@@ -1,0 +1,25 @@
+body {
+    background-color: tomato;
+}
+
+.container-navbar {
+    /* display: flex; */ /* Hapus agar navbar vertikal */
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    padding: 10px 20px;
+    background-color: white;
+}
+
+.ul-navbar {
+   background-color: rgb(218, 208, 23);
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    /* display: flex; */ /* Hapus ini agar vertikal */
+}
+
+.li-navbar {
+    border: 1px solid black;
+    padding: 10px 20px;
+    margin: 0 5px;
+}
